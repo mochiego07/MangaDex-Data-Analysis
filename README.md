@@ -29,7 +29,8 @@ For the reconstructed analysis, a **Random Forest classifier** was trained to pr
 
 The newly trained Random Forest achieved **73.2% test accuracy**, compared with **54.7%** for the majority-class baseline, on 6,014 test records. The confusion matrix shows that it correctly classified 2,579 completed titles and 1,824 ongoing titles, while misclassifying 1,611 titles overall. This result demonstrates some predictive value in the available metadata, but does not mean completion status can be identified perfectly.
 
-![Confusion matrix showing predictions for ongoing and completed manga](images/completion_confusion_matrix.png)
+
+![Random Forest Confusion Matrix](completion_confusion_matrix.png)
 
 *Confusion matrix from the reconstructed Random Forest analysis; rows show actual status and columns show predicted status.*
 
