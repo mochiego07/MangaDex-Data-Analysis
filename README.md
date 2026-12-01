@@ -45,7 +45,7 @@ This project strengthened my experience in working with API data, cleaning incon
 | [`mangadex_complete_analysis.ipynb`](mangadex_complete_analysis.ipynb) | Analysis notebook with code, explanations, graphs, and model evaluation |
 | [`mangadex_raw.csv`](mangadex_raw.csv) | Dataset used by the notebook |
 | [`Gagalings_presentation.pdf`](Gagalings_presentation.pdf) | Original group presentation |
-| `completion_confusion_matrix.png` | Key result plot displayed above |
+| [completion_confusion_matrix.png](completion_confusion_matrix.png) | Key result plot displayed above |
 
 To reproduce the analysis, place the notebook and CSV together, install its imported Python packages, and run the notebook from top to bottom. The original scraping code is retained in the appendix but disabled by default, so the analysis uses the included CSV rather than querying MangaDex again.
 
